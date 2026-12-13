@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Messaging.Contracts/Messaging.Contracts.csproj" />
+    <Project Path="src/RabbitMq.Common/RabbitMq.Common.csproj" />
+    <Project Path="src/RabbitMq.Producer/RabbitMq.Producer.csproj" />
+    <Project Path="src/RabbitMq.Consumer/RabbitMq.Consumer.csproj" />
+    <Project Path="src/Kafka.Producer/Kafka.Producer.csproj" />
+    <Project Path="src/Kafka.Consumer/Kafka.Consumer.csproj" />
+    <Project Path="src/AwsSqs.Producer/AwsSqs.Producer.csproj" />
+    <Project Path="src/AwsSqs.Consumer/AwsSqs.Consumer.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,18 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"   # management UI: guest / guest
+
+  kafka:
+    image: apache/kafka:3.8.0   # single-node KRaft, reachable at localhost:9092
+    ports:
+      - "9092:9092"
+
+  localstack:
+    image: localstack/localstack:3.8   # emulates AWS SQS locally
+    ports:
+      - "4566:4566"
+    environment:
+      SERVICES: sqs

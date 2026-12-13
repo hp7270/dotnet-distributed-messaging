@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RabbitMq.Producer": {
+      "commandName": "Project",
+      "commandLineArgs": "--poison"
+    }
+  }
+}
